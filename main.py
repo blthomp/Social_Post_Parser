@@ -1,6 +1,1 @@
-print("Calvin")
-print("Destiny")
-print("Grace")
-print("Mia")
-print("Karson")
-print("Austin")
+#Function name "MainMessage", I'll recive the message and put all the words into a dictonary. Then ill send my message to MIA for word count and also send it AUSTIN so he can modirate it. and than after i get both back ill get tyhe data and send it to MICHA so he can do whatevea with it
