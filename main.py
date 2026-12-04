@@ -1,3 +1,4 @@
+#micah will give me the whole post and I will sort it into main message hashtag and @. I will put the three of them into lists. Written by Jacob V.
 
 #Micah is calling my function, sort_#. Micah is providing the hashtags of the post as a parameter. I will then sort them into a dictionary and count the amount of times that same hashtag is repeated, and put it as the value.
 #helpmehelpmehelopehlpe help m HELP
