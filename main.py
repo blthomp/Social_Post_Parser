@@ -1,6 +1,10 @@
-print("Calvin")
-print("Destiny")
-print("Grace")
-print("Mia")
-print("Karson")
-print("Austin")
+#put this at the start
+baselist = []
+atlist = {}
+
+#put this at the end
+baselist.append(base)
+atlist.update({ait: [baselist]})
+
+#for testing
+print(atlist)
