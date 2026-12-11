@@ -1,3 +1,6 @@
+#put this at the start
+baselist = []
+atlist = {}
 post = input("insert post (for example banana found footage you wont believe what just happened #ghostnana #spooky @mydad #ilovemydad @bananaloveranonymouse")
 hash_flag = False
 at_flag = False
@@ -41,6 +44,12 @@ print(whole)
 #non micah function
 word_count
 #and whatever else we need
+#put this at the end
+baselist.append(base)
+atlist.update({ait: [baselist]})
+
+#for testing
+print(atlist)
 
 """
 i don thave a name for function yet Ok? Ok Ok Yay ok -------------  Ok scrap that function name is word_count
