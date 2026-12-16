@@ -14,6 +14,12 @@ print(atlist)
 #Function name "MainMessage", I'll recive the message and put all the words into a dictonary. Then ill send my message to MIA for word count and also send it AUSTIN so he can modirate it. and than after i get both back ill get tyhe data and send it to MICHA so he can do whatevea with it
 
 #micah will give me the whole post and I will sort it into main message hashtag and @. I will put the three of them into lists. Written by Jacob V.
+def sort_algo():
+    words=[]
+    wordsyouneedtosort=input("What word do you want? ")#input what I sort
+    words.append(wordsyouneedtosort)
+    words.sort()
+    return(words)
 
 #Micah is calling my function, sort_hash. Micah is providing the hashtags of the post as a parameter. I will then sort them into a list and create a function count the amount of times that same hashtag is repeated, and return it as an integer value
 def sort_hash(tag):
