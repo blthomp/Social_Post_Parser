@@ -8,7 +8,7 @@ class statfind:
         self.text = text
     #find letters
     def findletters(self):
-        patternforletters = r"[A-Za-z]+"
+        patternforletters = r"[A-Za-z]"
         letters = re.findall(patternforletters, self.text)
         return letters
     
